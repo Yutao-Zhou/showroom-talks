@@ -14,6 +14,94 @@
         "title": "新增站点通知和功能更新记录",
         "summary": "打开「通知与更新」即可查看站点公告和功能变更。重要通知会显示在页面顶部。"
       }
+    },
+    {
+      "id": "2026-11-10-bilingual-and-theme",
+      "date": "2026-11-10",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "中英文试驾文章与深色模式",
+        "summary": "可切换文章语言和深浅外观，站点会记住浏览器里的选择。"
+      },
+      "en": {
+        "title": "Bilingual reviews and dark mode",
+        "summary": "Added English and Chinese reviews plus a saved appearance preference."
+      },
+      "sourceCommits": [
+        "d411cc18d6ef66ef7e659741dd2928daf2e89e4e"
+      ]
+    },
+    {
+      "id": "2026-11-10-driving-journal-redesign",
+      "date": "2026-11-10",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "试驾日记改版",
+        "summary": "可搜索车型、按动力类型筛选、收藏试驾文章，并通过原有文章链接打开新版页面。"
+      },
+      "en": {
+        "title": "Driving journal redesign",
+        "summary": "Added model search, powertrain filters and bookmarks, with old review URLs continuing to open the redesigned pages."
+      },
+      "sourceCommits": [
+        "cd33d19ad3208ba21d7c8b3bda8042d03aebbdfe"
+      ]
+    },
+    {
+      "id": "2024-01-03-bmw-and-review-navigation",
+      "date": "2024-01-03",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "新增 BMW 550i 试驾与文章导航",
+        "summary": "发布 BMW 550i（F10）试驾记录，加入上一篇、下一篇和返回顶部的入口。"
+      },
+      "en": {
+        "title": "BMW 550i review and article navigation",
+        "summary": "Published the BMW 550i (F10) review and added previous, next and back-to-top controls."
+      },
+      "sourceCommits": [
+        "7549962042feb1e618c700f507fbf54de269ab3e",
+        "9dd0b5098f1e04ab19ed8bed55a0c60394f7ded9"
+      ]
+    },
+    {
+      "id": "2024-01-02-tesla-model-3-review",
+      "date": "2024-01-02",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "新增 Tesla Model 3 试驾",
+        "summary": "发布 Tesla Model 3 的试驾记录。"
+      },
+      "en": {
+        "title": "Tesla Model 3 review",
+        "summary": "Published the Tesla Model 3 driving review."
+      },
+      "sourceCommits": [
+        "b6812e2757a50149c60dcafd5c0af910aaf5d21c"
+      ]
+    },
+    {
+      "id": "2024-01-01-journal-launch",
+      "date": "2024-01-01",
+      "category": "feature",
+      "notify": false,
+      "zh": {
+        "title": "试驾记录站上线",
+        "summary": "上线个人试驾记录站，提供文章列表与独立的文章页面。"
+      },
+      "en": {
+        "title": "Driving review site launched",
+        "summary": "Launched the original site with a review list and individual article pages."
+      },
+      "sourceCommits": [
+        "b3ddac014734921e2116eb60c5ddabf905a4f577",
+        "16a574b165c4ff27e1e63ca3b703b263989e0077",
+        "44f67bd17e62416d41ef003296c83ee57acaf6cc"
+      ]
     }
   ]
 }
